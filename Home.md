@@ -8,14 +8,7 @@
 ***
 
 # 프로젝트 기술 스택
-- Java 17
-- Spring Boot 3.2.0
-- JPA
-- QueryDSL
-- MySql
-- Flyway
-- Redis
-- Spring Rest docs 
-(이미지로 기술 스택 정리하기)
+![image](https://github.com/yht0827/kfanboy/assets/35368554/12d1ace4-b8c1-4c5c-892f-9d2a6604e519)
+
 
 
