@@ -10,6 +10,12 @@
 # 프로젝트 기술 스택
 - Java 17
 - Spring Boot 3.2.0
+- JPA
+- QueryDSL
+- MySql
+- Flyway
+- Redis
+- Spring Rest docs 
+(이미지로 기술 스택 정리하기)
 
-# 기술 사용 이유
 
